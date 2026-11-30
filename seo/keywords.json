@@ -1,5 +1,5 @@
 {
- "_comment": "Target keyword map: one primary keyword per URL, plus supporting terms. One page should own one primary keyword — two pages targeting the same term compete with each other (keyword cannibalisation) and both rank worse. Before creating a new page or post, check its primary keyword is not already claimed here. 'position' is filled in by the weekly run from Google Search Console data; null means not yet measured.",
+ "_comment": "Target keyword map: one primary keyword per URL, plus supporting terms. One page should own one primary keyword \u2014 two pages targeting the same term compete with each other (keyword cannibalisation) and both rank worse. Before creating a new page or post, check its primary keyword is not already claimed here. 'position' is filled in by the weekly run from Google Search Console data; null means not yet measured.",
  "targets": [
   {
    "url": "/",
@@ -10,7 +10,7 @@
     "3PL company Houston TX"
    ],
    "intent": "commercial",
-   "position": 18.1
+   "position": 19.6
   },
   {
    "url": "/ecommerce-fulfillment-houston/",
@@ -21,7 +21,7 @@
     "pick and pack Houston"
    ],
    "intent": "commercial",
-   "position": 34.7
+   "position": 32.1
   },
   {
    "url": "/warehousing-storage-houston/",
@@ -32,7 +32,7 @@
     "inventory storage Houston TX"
    ],
    "intent": "commercial",
-   "position": 36.4
+   "position": 33.7
   },
   {
    "url": "/container-drayage-devanning-houston/",
@@ -43,7 +43,7 @@
     "container unloading Houston"
    ],
    "intent": "commercial",
-   "position": 33.0
+   "position": 28.8
   },
   {
    "url": "/amazon-fba-prep-houston/",
@@ -54,7 +54,7 @@
     "FBA forwarding Texas"
    ],
    "intent": "commercial",
-   "position": 11.5
+   "position": 9.0
   },
   {
    "url": "/kitting-assembly-houston/",
@@ -64,7 +64,7 @@
     "product bundling service Texas"
    ],
    "intent": "commercial",
-   "position": 59.9
+   "position": 58.2
   },
   {
    "url": "/fbm-fulfillment-by-merchant-houston/",
@@ -74,7 +74,7 @@
     "Amazon FBM service Texas"
    ],
    "intent": "commercial",
-   "position": 24.2
+   "position": 25.2
   },
   {
    "url": "/b2b-fulfillment-houston/",
@@ -85,7 +85,7 @@
     "retail compliance 3PL"
    ],
    "intent": "commercial",
-   "position": 16.8
+   "position": 17.2
   },
   {
    "url": "/3pl-fulfillment-katy-tx/",
@@ -94,7 +94,7 @@
     "fulfillment center Katy Texas"
    ],
    "intent": "local",
-   "position": 40.4
+   "position": 40.6
   },
   {
    "url": "/3pl-fulfillment-sugar-land-tx/",
@@ -103,7 +103,7 @@
     "fulfillment center Sugar Land"
    ],
    "intent": "local",
-   "position": 30.8
+   "position": 30.3
   },
   {
    "url": "/3pl-fulfillment-cypress-tx/",
@@ -112,7 +112,7 @@
     "fulfillment center Cypress Texas"
    ],
    "intent": "local",
-   "position": 16.5
+   "position": 20.7
   },
   {
    "url": "/3pl-fulfillment-pasadena-tx/",
@@ -121,7 +121,7 @@
     "fulfillment center Pasadena Texas"
    ],
    "intent": "local",
-   "position": 51.8
+   "position": 51.4
   },
   {
    "url": "/guides/3pl-fulfillment-cost-houston/",
@@ -132,7 +132,7 @@
     "fulfillment pricing breakdown"
    ],
    "intent": "informational",
-   "position": 4.2
+   "position": 3.6
   },
   {
    "url": "/guides/3pl-vs-in-house-fulfillment/",
@@ -152,7 +152,7 @@
     "Houston import process"
    ],
    "intent": "informational",
-   "position": 8.0
+   "position": 7.7
   },
   {
    "url": "/guides/",
@@ -161,7 +161,7 @@
     "fulfillment guides"
    ],
    "intent": "informational",
-   "position": 8.7
+   "position": 10.3
   },
   {
    "url": "/blog/",
@@ -170,7 +170,7 @@
     "fulfillment blog"
    ],
    "intent": "informational",
-   "position": 2.4
+   "position": 2.2
   },
   {
    "url": "/blog/how-to-choose-a-3pl/",
@@ -191,7 +191,7 @@
     "switching to a 3PL"
    ],
    "intent": "informational",
-   "position": 6.3
+   "position": 6.2
   },
   {
    "url": "/blog/peak-season-fulfillment-planning/",
@@ -213,7 +213,7 @@
     "floor-loaded container unloading"
    ],
    "intent": "informational",
-   "position": 11.0
+   "position": 10.6
   },
   {
    "url": "/blog/dim-weight-shipping-zones-explained/",
@@ -225,10 +225,19 @@
    ],
    "intent": "informational",
    "position": null
+  },
+  {
+   "url": "/blog/amazon-fba-vs-fbm-which-is-cheaper/",
+   "primary": "Amazon FBA vs FBM which is cheaper",
+   "supporting": [
+    "FBA vs FBM cost",
+    "FBA or FBM for oversized products"
+   ],
+   "intent": "informational",
+   "position": null
   }
  ],
  "opportunities": [
-  "Amazon FBA vs FBM which is cheaper",
   "reduce shipping costs ecommerce",
   "inventory forecasting for small brands",
   "retail chargebacks how to avoid",
