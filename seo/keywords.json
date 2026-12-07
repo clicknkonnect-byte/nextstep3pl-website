@@ -10,7 +10,7 @@
     "3PL company Houston TX"
    ],
    "intent": "commercial",
-   "position": 19.6
+   "position": 22.4
   },
   {
    "url": "/ecommerce-fulfillment-houston/",
@@ -21,7 +21,7 @@
     "pick and pack Houston"
    ],
    "intent": "commercial",
-   "position": 32.1
+   "position": 32.0
   },
   {
    "url": "/warehousing-storage-houston/",
@@ -32,7 +32,7 @@
     "inventory storage Houston TX"
    ],
    "intent": "commercial",
-   "position": 33.7
+   "position": 24.6
   },
   {
    "url": "/container-drayage-devanning-houston/",
@@ -43,7 +43,7 @@
     "container unloading Houston"
    ],
    "intent": "commercial",
-   "position": 28.8
+   "position": 24.7
   },
   {
    "url": "/amazon-fba-prep-houston/",
@@ -54,7 +54,7 @@
     "FBA forwarding Texas"
    ],
    "intent": "commercial",
-   "position": 9.0
+   "position": 16.8
   },
   {
    "url": "/kitting-assembly-houston/",
@@ -64,7 +64,7 @@
     "product bundling service Texas"
    ],
    "intent": "commercial",
-   "position": 58.2
+   "position": 57.7
   },
   {
    "url": "/fbm-fulfillment-by-merchant-houston/",
@@ -74,7 +74,7 @@
     "Amazon FBM service Texas"
    ],
    "intent": "commercial",
-   "position": 25.2
+   "position": 24.1
   },
   {
    "url": "/b2b-fulfillment-houston/",
@@ -85,7 +85,7 @@
     "retail compliance 3PL"
    ],
    "intent": "commercial",
-   "position": 17.2
+   "position": 22.7
   },
   {
    "url": "/3pl-fulfillment-katy-tx/",
@@ -94,7 +94,7 @@
     "fulfillment center Katy Texas"
    ],
    "intent": "local",
-   "position": 40.6
+   "position": 39.2
   },
   {
    "url": "/3pl-fulfillment-sugar-land-tx/",
@@ -103,7 +103,7 @@
     "fulfillment center Sugar Land"
    ],
    "intent": "local",
-   "position": 30.3
+   "position": 30.0
   },
   {
    "url": "/3pl-fulfillment-cypress-tx/",
@@ -112,7 +112,7 @@
     "fulfillment center Cypress Texas"
    ],
    "intent": "local",
-   "position": 20.7
+   "position": 22.9
   },
   {
    "url": "/3pl-fulfillment-pasadena-tx/",
@@ -121,7 +121,7 @@
     "fulfillment center Pasadena Texas"
    ],
    "intent": "local",
-   "position": 51.4
+   "position": 50.6
   },
   {
    "url": "/guides/3pl-fulfillment-cost-houston/",
@@ -132,7 +132,7 @@
     "fulfillment pricing breakdown"
    ],
    "intent": "informational",
-   "position": 3.6
+   "position": 5.7
   },
   {
    "url": "/guides/3pl-vs-in-house-fulfillment/",
@@ -142,7 +142,7 @@
     "in-house vs outsourced fulfillment cost"
    ],
    "intent": "informational",
-   "position": 5.0
+   "position": 2.0
   },
   {
    "url": "/guides/importing-through-port-of-houston/",
@@ -152,7 +152,7 @@
     "Houston import process"
    ],
    "intent": "informational",
-   "position": 7.7
+   "position": 7.4
   },
   {
    "url": "/guides/",
@@ -161,7 +161,7 @@
     "fulfillment guides"
    ],
    "intent": "informational",
-   "position": 10.3
+   "position": 9.6
   },
   {
    "url": "/blog/",
@@ -170,7 +170,7 @@
     "fulfillment blog"
    ],
    "intent": "informational",
-   "position": 2.2
+   "position": 3.8
   },
   {
    "url": "/blog/how-to-choose-a-3pl/",
@@ -191,7 +191,7 @@
     "switching to a 3PL"
    ],
    "intent": "informational",
-   "position": 6.2
+   "position": 6.4
   },
   {
    "url": "/blog/peak-season-fulfillment-planning/",
@@ -202,7 +202,7 @@
     "Q4 fulfillment checklist"
    ],
    "intent": "informational",
-   "position": 10.7
+   "position": 9.5
   },
   {
    "url": "/blog/what-is-devanning/",
@@ -213,7 +213,7 @@
     "floor-loaded container unloading"
    ],
    "intent": "informational",
-   "position": 10.6
+   "position": 10.3
   },
   {
    "url": "/blog/dim-weight-shipping-zones-explained/",
@@ -224,7 +224,7 @@
     "billable weight"
    ],
    "intent": "informational",
-   "position": null
+   "position": 7.4
   },
   {
    "url": "/blog/amazon-fba-vs-fbm-which-is-cheaper/",
@@ -234,13 +234,23 @@
     "FBA or FBM for oversized products"
    ],
    "intent": "informational",
+   "position": 16.1
+  },
+  {
+   "url": "/blog/retail-chargebacks-how-to-avoid/",
+   "primary": "retail chargebacks how to avoid",
+   "supporting": [
+    "routing guide compliance",
+    "vendor chargebacks",
+    "ASN and GS1-128 labeling"
+   ],
+   "intent": "informational",
    "position": null
   }
  ],
  "opportunities": [
   "reduce shipping costs ecommerce",
   "inventory forecasting for small brands",
-  "retail chargebacks how to avoid",
   "Texas sales tax and 3PL nexus"
  ]
 }
